@@ -49,8 +49,7 @@ class AnisBelaggoun:
     poste     = "AI Software Engineer (alternant) @ Worldgrid groupe ALTEN"
     etudes    = "Master Informatique — Université Lyon 1"
     mission   = "Transformer les capacités LLM en outils adoptés par les équipes métier"
-    expertise = ["RAG", "GraphRAG", "Agents IA", "Prompt Engineering", "Automatisation"]
-    poc_prod  = ["FastAPI", "Docker", "MCP"]
+    expertise = ["RAG", "GraphRAG", "Agents IA", "Automatisation",Data engineering]
 ```
 
 > Un modèle n'a de valeur que s'il est **utilisé**. Je relie l'IA générative (RAG, agents, OpenAI) à des besoins métier concrets — devis, CRM, documentation technique — et j'industrialise les POCs en outils fiables, réellement adoptés par les équipes.

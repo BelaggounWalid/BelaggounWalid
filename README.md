@@ -46,7 +46,7 @@
 
 ```python
 class AnisBelaggoun:
-    poste     = "AI Software Engineer (alternant) @ Ekoalu"
+    poste     = "AI Software Engineer (alternant) @ Worldgrid groupe ALTEN"
     etudes    = "Master Informatique — Université Lyon 1"
     mission   = "Transformer les capacités LLM en outils adoptés par les équipes métier"
     expertise = ["RAG", "GraphRAG", "Agents IA", "Prompt Engineering", "Automatisation"]
@@ -95,6 +95,11 @@ class AnisBelaggoun:
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 
 ## Expérience
+**GEN AI Engineer — Alternant** · Worldgrid groupe ALTEN · *SEPT. 2026 → août 2027*
+Intégration de l'IA souveraine via vllm Dans des outils internes · pipelines RAG, agents IA .
+GEN AI for coding génération .
+mise en place d'une software factory pour des taches de code agentique.
+aide a l'amélioration de la solution MAIA du groupe .
 
 **AI Software Engineer — Alternant** · Ekoalu · *nov. 2025 → août 2026*
 Intégration de l'API OpenAI (fine-tuning) dans des outils internes · pipelines RAG, agents IA et prompt chaining avec LangChain · automatisation des workflows (n8n : devis, emails, synchro données) · CRM intelligent (Airtable + NLP/LLM) · industrialisation de POCs vers la production (FastAPI, Docker, MCP).

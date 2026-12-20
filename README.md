@@ -144,7 +144,7 @@ Français — natif &nbsp;·&nbsp; Anglais — C2 (LanguageCert, 2025)
 
 ```python
 class AnisBelaggoun:
-    role      = "AI Software Engineer (apprentice) @ Ekoalu"
+    role      = "AI Software Engineer (apprentice) @ Worldgrid by ALTEN"
     studies   = "MSc Computer Science — University of Lyon 1"
     mission   = "Turning LLM capabilities into tools business teams actually adopt"
     expertise = ["RAG", "GraphRAG", "AI Agents", "Prompt Engineering", "Automation"]
